@@ -1,0 +1,20 @@
+{
+  "name": "tblite",
+  "package": "tblite",
+  "version": "1.0.0",
+  "title": "مكتبة tblite — مكتبة tblite للغة APL للغة APL",
+  "description": "مكتبة tblite للغة APL. كلمات عربية للغة APL تلف حزمة tblite.",
+  "entry": "tblite_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tblite"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tblite"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tblite"
+}
