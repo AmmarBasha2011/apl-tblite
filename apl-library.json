@@ -3,7 +3,7 @@
  "package": "tblite",
  "version": "1.0.0",
  "title": "مكتبة tblite للغة APL",
- "description": "مكتبة tblite للغة APL. كلمات عربية للغة APL تلف حزمة tblite.",
+ "description": "حسابات كيمياء الكم بالارتباط الضيّق بأسماء عربية: الطاقة والتدرّج.",
  "entry": "tblite_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
